@@ -40,7 +40,7 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 &nbsp;&nbsp; 3.2 Service Name (leave blank to erase): Enter `RTÉ Radio Player (CE)`<br>
 &nbsp;&nbsp; ℹ️ You can also specify a name of your choice.
 
-&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/ro_RO/`
+&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/en_IE/`
 
 &nbsp;&nbsp; 3.4 Polling interval (seconds): Enter `300`
 
@@ -48,7 +48,7 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 
 &nbsp;&nbsp; 3.6a Strings table (optional) - Version: Enter `1`<br>
 &nbsp;&nbsp; ⚠️ After an update, this number must be increased. (May differ from screenshot.)<br>
-&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/ro_RO/manifest1.json`
+&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/en_IE/manifest1.json`
 
 &nbsp;&nbsp; 3.7  Container Type: Choose `Music Service`
 
